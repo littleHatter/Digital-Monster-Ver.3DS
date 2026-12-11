@@ -1,3 +1,0 @@
-This folder contains the alternative images to use for the normal gameplay bottom screen when they have been customised, alongside the new top screen backgrounds. They match the customisation screen alternate images.
-
-To prevent confusion: The Top Layer of the Customisation Screen shares its customisation variable with the Middle Layer of the normal gameplay screen

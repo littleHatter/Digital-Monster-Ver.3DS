@@ -1,5 +1,0 @@
-The objects are layered from 1 to 5, with 5 being drawn on top.
-
-_deselected versions are used when the file is not selected.
-
-_selected versions are used when the file is selected.
