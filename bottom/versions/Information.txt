@@ -1,0 +1,13 @@
+The assets in this folder are used to assemble the Version Selection screen.
+When the player resets a device, or opens a save file slot that has not been initialized, they are allowed to choose which version of Digimon they'd like to play, provided the appropriate ROM is present on their storage.
+
+The regular bottom screen display is temporarily rendered unable to be interacted with; still displayed but with the buttons unable to be used. The overlay.png is then placed atop it to mask it out so the Digimon Version Selection graphics can be clearly viewed.
+
+Each image is positioned so that when composited it creates a full image, with overlay.png being positioned beneath all "Digimon##" images.
+
+Each Digimon## image only appears if the corresponding rom .bin file is present, for example:
+DigimonV2.png is only displayed if DigimonV2.bin is found in the user's storage.
+
+When the corresponding image is pressed, the save slot is initialised to play the chosen ROM. The overlay and version graphics then disappear, and bottom screen functionality returns to normal.
+
+NONE.png is displayed if no ROMs can be found, the user will be unable to proceed and must turn off their device or return to the home menu and ensure the ROMs are in the appropriate location

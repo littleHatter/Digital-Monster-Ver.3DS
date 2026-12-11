@@ -1,0 +1,23 @@
+This "Middlelayer" is rendered beneath the top layer but above the bottom layer.
+
+"Decoration" does not react to presses, and does nothing.
+
+"Customize" will open the customisation menu, when we have it implemented.
+
+"Save" will save the current file.
+
+"Increase_Timescale" will increase the timescale variable when implemented, in the following order: 1, 2, 5, 10, 25.
+
+"Decrease_Timescale" will decrease the timescale variable when implemented, to a minimum of 1.
+
+"Timescale_#" is the timescale number to display, matching the selected timescale variable.
+
+"A" acts as the toy's A button.
+
+"B" acts as the toy's B button.
+
+"C" acts as the toy's C button.
+
+All bar "Decoration" and "Timescale_#" shift down two pixels when pressed, then return to their original position over two frames when released, one pixel at a time.
+
+They will also emit the "Button.wav" sound when pressed.

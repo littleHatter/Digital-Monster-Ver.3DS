@@ -1,0 +1,3 @@
+The assets in this archive can be used to construct a full bottom screen image during gameplay.
+
+This does not yet contain assets for choosing a battle opponent or selecting which version of Digimon to play, nor a customization screen. These will be created later as more features are implemented.

@@ -1,0 +1,60 @@
+This archive contains assets required to construct the Battle Selection screen
+
+The Bottom_Layer graphic is superimposed over the existing bottom screen visual.
+The regular bottom screen buttons and interactivity is temporarily disabled when the Battle Selection screen is opened, and pressing the physical B button on the 3DS exits this screen without making a selection.
+
+There are 6 "versions" of the roster, ver1 through ver6, each displaying their own graphics for the opponent to battle.
+
+The opponents are mapped as thus:
+
+Child1 - Slot 3, No boost
+Child2 - Slot 4, No boost
+Adult1 - Slot B, No boost
+Adult2 - Slot 5, No boost
+Adult3 - Slot 6, No boost
+Adult4 - Slot 7, No boost
+Adult5 - Slot 8, No boost
+Adult6 - Slot 9, No boost
+Adult7 - Slot A, No boost
+Perfect1 - Slot C, No boost
+Perfect2 - Slot D, No boost
+Perfect3 - Slot E, No boost
+Bonus - Slot C, Boost +4
+
+They are unlocked in that order as each previous member of the roster is defeated. Prior to that the graphic for the next opponent is either hidden or displayed with 75% alpha and cannot be activated.
+
+Common to all battle rosters are the following graphics:
+Bottom_Layer.png, which is layered behind the others.
+Next.png, which moves to the next Version roster, wrapping back to 1 if the player goes beyond 6
+Previous.png, which moves backwards through the Versions, wrapping back to 6 is the player goes beyond 1
+Crown.png, displayed when all opponents in a roster have been defeated.
+
+Pressing an actively unlocked opponent or the Next/Previous arrows plays the existing button beep sound.
+
+Each Version tracks its own opponent defeated flags, so the user can work through each of them one by one.
+Save data across the battle selection screen is not restricted to the currently selected save slot, progress applies universally. It is also not erased when the user resets a device, either.
+
+A goal for this addition is to capture when the battle state is currently in play.
+When the user is in battle against an opponent, the time scale is set to 1x. 
+Additionally, if the user has music currently selected for play and the data for the battle music is present, we can play the following themes during the battle sequence only, with the themes matched against certain groups of opponents:
+
+normal_battle_2.wav
+Child1 
+Child2 
+Adult1 
+
+event_battle.wav
+Adult2
+Adult3
+Adult4
+Adult5
+Adult6
+Adult7
+
+normal_battle.wav
+Perfect1 
+Perfect2 
+Perfect3 
+
+912_bank_32_seq_03.wav
+Bonus 

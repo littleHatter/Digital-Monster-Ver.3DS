@@ -1,0 +1,24 @@
+{
+  "format": "PCM signed 16-bit little endian stereo",
+  "loop_end_convention": "exclusive; WAV smpl uses inclusive end",
+  "tracks": [
+    {
+      "file": "912_bank_32_seq_03.wav",
+      "source": "912 BANK 32 - SEQ 03.mp3",
+      "sample_rate": 32768,
+      "channels": 2,
+      "bits_per_sample": 16,
+      "loop_start_frame": 130176,
+      "loop_end_frame_exclusive": 829227,
+      "loop_length_frames": 699051,
+      "loop_seconds": 21.333343505859375,
+      "intro_seconds": 3.97265625,
+      "join_stereo_correlation": [
+        0.9964429634525375,
+        0.9963886514996917
+      ],
+      "gain": 2.292374849319458,
+      "peak_dbfs": -1.9999176615976177
+    }
+  ]
+}
