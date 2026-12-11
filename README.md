@@ -3,6 +3,8 @@
 A Nintendo 3DS homebrew emulator for vintage Digital Monster virtual pets,
 built on Paramix Studio’s V1Emu with some elements derived from Brickemupy.
 
+![alt text](https://github.com/littleHatter/Digital-Monster-Ver.3DS/blob/main/DM3DS1.webp "Gameplay Screenshot")  ![alt text](https://github.com/littleHatter/Digital-Monster-Ver.3DS/blob/main/DM3DS7.webp "Gameplay Screenshot") 
+
 ## Install
 
 1. Extract the install ZIP to the root of the SD card so the application is at
