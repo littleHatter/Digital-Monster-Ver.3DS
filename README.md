@@ -33,7 +33,7 @@ original ROM file before choosing a replacement, the old pet can still load.
 | --- | --- |
 | Physical X, A, B | Toy A, B, C, respectively |
 | Bottom-screen toy buttons | Toy A, B, C |
-| Frame Lock | open customization and reset screen|
+| Frame Lock | Open customization, music options and device reset screen|
 | Numbered Keychains | Switch to a save slot on the current page |
 | Page Swap Arrows | Toggle files 1–5 and 6–10 while the active pet keeps running |
 | SAVE | Save the active slot |
