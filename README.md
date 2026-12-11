@@ -97,3 +97,4 @@ The emulator core is derived from mameise’s Paramix Studio V1Emu
 (commit `b114ca49ea1d5a15b11776be0af9563bcff77798`), which is based
 on Jean-Christophe Rona’s TamaLIB. See [LICENSE](LICENSE),
 [NOTICE.md](NOTICE.md), and [the TamaLIB license](core/LICENSE_tamalib).
+Some graphical assets derived from assets included with Azya52's [BrickEmyPy](https://github.com/azya52/BrickEmuPy) 
